@@ -1,9 +1,34 @@
 {
-  "version": "3.1.0",
-  "release_date": "2026-11-30",
-  "download_site": "3bun.org",
-  "site_password": "0000",
-  "changelog": [
-    "사소한 버그 수정"
-  ]
+  "feature_flags": {
+    "use_update_check": "yes",
+    "use_kill_switch": "no",
+    "use_expiration_check": "yes",
+    "use_notice": "no"
+  },
+  "app_info": {
+    "latest_version": "3.0",
+    "expiration_date": "2027-12-31",
+    "release_date": "2026-12-02",
+    "download_url": "https://3bun.org",
+    "download_site": "3bun.org",
+    "site_password": "0000",
+    "changelog": [
+      "IE/Legacy Edge 접속기록(WebCache) 수집 추가",
+      "휴지통 삭제 폴더 내부 파일까지 전개",
+      "인터넷 접속기록 전 계정 수집",
+      "관리자 권한 실행 기본 적용"
+    ]
+  },
+  "kill_switch": {
+    "status": "RUN",
+    "min_required_version": "0.9",
+    "forbidden_versions": [],
+    "stop_message": ""
+  },
+  "remote_notice": {
+    "notice_id": "00",
+    "title": "",
+    "content": "",
+    "is_critical": false
+  }
 }
